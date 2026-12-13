@@ -1,7 +1,5 @@
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./.nojekyll
-6e2fae894f7541b9fdc7e0b19003246a056907bd762b73d2ee76410d5e840b69  ./assets/app.6e2fae894f75.css
 801ec533ed3ccefe625746260d4f077864650cd11e5af695a89da67ed461db0c  ./assets/app.801ec533ed3c.css
-c918ab25eef3a686f06cfddf77c4a87fa50d367485023b7eec2decdde17afe97  ./assets/app.c918ab25eef3.js
 f3fba70fce2c580c275f5c0d1d57a9c7a58639b34c2b8a13da1e32542cebf7c0  ./assets/app.f3fba70fce2c.js
 7ee6ab861a8dcf1a106affd7c108d147750d46cd39a1670df6bfcd1324dc7989  ./assets/media/anatomy/back.webp
 9cdad120dd9547c953aea0361cd35b97f26a59ddc6179a061fe5bb72a190a850  ./assets/media/anatomy/front.webp
@@ -153,5 +151,5 @@ c07605e0f31e6c59b4aa9cd919cfc61c0fd12451ad7022e0abe94fd27deeb718  ./data/nutriti
 2162e714af7f70eedb32a5aea37e43f96e46f65f79af57fde310e98915b9fbca  ./data/nutrition/2026.12.8/reports/coverage.md
 055ccdbc2b14e7b303709ea20696ef5907d6fe05732523b1af3abe4b53e94065  ./data/nutrition/2026.12.8/reports/recipes.json
 d64ea9cd7bb90931311a6923acd7e57a26ebb32daeb03b9b99adbeba576e2f6d  ./data/nutrition/manifest.json
-696c294ff7bf797a5dad3c4f65bb9bb536d89a496ae25ea15c334344bcf519b3  ./index.html
-ca1d35abb755e5f29cd009282df5efafa30e362429cc66507d0ace5eace12a4c  ./sw.js
+f871bd156cd0a5beb93ded1daecacfedf23b7d8351df69e0b08a1a7142f3425e  ./index.html
+9ed74b14760d872a31a2ee4a0dd337231857e2405fa43f8945e2f54bec801418  ./sw.js
